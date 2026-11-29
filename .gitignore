@@ -27,6 +27,8 @@ mlflow.db
 mlflow.db-*
 models/*
 !models/.gitkeep
+!models/best_model.joblib
+!models/best_model_metadata.json
 
 # Application/runtime output
 logs/
